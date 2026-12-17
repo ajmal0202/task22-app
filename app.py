@@ -3,7 +3,7 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-VERSION = "v2"
+VERSION = "v3"
 
 @app.route("/")
 def home():
